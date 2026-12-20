@@ -1,0 +1,3 @@
+# Keep provider API keys out of Codex child shell tools.
+[shell_environment_policy]
+filters = { ANTHROPIC_API_KEY = "exclude", OPENAI_API_KEY = "exclude", PASEO_PASSWORD = "exclude" }

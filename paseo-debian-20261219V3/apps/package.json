@@ -1,0 +1,8 @@
+{
+  "name": "paseo-debian-runtime",
+  "version": "3.0.0",
+  "private": true,
+  "dependencies": {
+    "@getpaseo/cli": "latest"
+  }
+}

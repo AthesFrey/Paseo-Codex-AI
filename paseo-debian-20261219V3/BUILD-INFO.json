@@ -1,0 +1,8 @@
+{
+  "archive_method": "git archive from clean HEAD",
+  "release": "paseo-debian-20261219V3",
+  "source_commit": "17d108cc4cddcc84cf70cd0f8ba60092024dc651",
+  "source_directory": "paseo-debian-20261219V3",
+  "source_epoch": 1797693401,
+  "source_repository": "https://github.com/AthesFrey/Paseo-Codex-AI.git"
+}
